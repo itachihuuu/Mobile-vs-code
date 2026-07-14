@@ -1,0 +1,17 @@
+version: "3.8"
+
+services:
+  free-palm-studio:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: free-palm-studio
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+      - PORT=3000
+      # The Gemini API Key must be supplied here for AI generation features
+      - GEMINI_API_KEY=${GEMINI_API_KEY:-""}
+      - APP_URL=${APP_URL:-"http://localhost:3000"}
+    restart: unless-stopped

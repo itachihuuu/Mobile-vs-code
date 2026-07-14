@@ -1,0 +1,8 @@
+{
+  "name": "KeepClaw - AI Agent Hosting Platform",
+  "description": "A high-fidelity full-stack Mobile IDE replicating Visual Studio Code, optimized for touch controls. Powered by Monaco Editor, integrated sandboxed Linux shell terminals, git repositories, and server-side Gemini AI Copilot.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
